@@ -105,6 +105,88 @@ traversal (3 types)
 - pre order- CLR
 - post order- LCR
 - in order- LRC 
-- 
-- 
+
+------------------------------------------------------------------------------------------------------------------------
+WEEK 1, Wednesday, 8/16/17
+
+BINARY SEARCH TREES 
+- Preorder(C - print, L - recursively L, R - recursively R)
+- Inorder(LCR)
+- Postorder (LRC)
+- root should defined in BST class and should be hidden(not accessible to public)
+- stopping condition is when we hit null (if null, then stop, OR as long as it is not null, keep going)
+
+PREORDER
+public void preorder() {
+   preorder(root); 
+}
+
+private void preorder(Node tree) {
+   if (tree !=null) { 
+      S.O.P(tree.value);
+      preorder(tree.left);
+      preorder(tree.right);
+   }
+}
+
+INORDER 
+public void inorder() {
+   inorder(root); 
+}
+
+private void inorder(Node tree) {
+   if (tree !=null) { 
+      inorder(tree.left);
+      S.O.P(tree.value);
+      inorder(tree.right);
+   }
+}
+
+FIND MIN (go all the way to the left)
+int findMin(Node tree) {
+   if (tree.left == null) 
+      return tree.value;
+   return findMin(tree.left);
+}
+
+REMOVAL
+situations to consider
+- remove from 1 element list
+- remove end of list (leaf) 
+- the middle of the list... for the think of! 
+
+- 1) find node that you need to delete by searching the tree 
+- 2) maintain a node of the one that needs to be deleted and the parent 
+- 3) case where it has two children OR case where node has 0 or 1 child 
+- Find min of R subtree OR max of L subtree, delete node and find pointer(s)
+
+public class BST {
+   private Node root; 
+   public BST() {
+      root = null; 
+   } 
+
+   public void remove(int val) {
+      //search 
+      if (root != null) {
+         Node parent = null; 
+         Node currNode = root; 
+         boolean found = false; 
+         
+         while (currNode != null && !found) {   
+            if (currNode.value = val)
+                found = true; 
+            else if (currNode.value < val)
+
+            else 
+
+         } 
+      }
+      //have a reference to parent
+      //two child case? one child? zero children? 
+   }
+}
+
+
+
 
