@@ -166,7 +166,7 @@ public class BST {
       root = null; 
    } 
 
-   public void remove(int val) {
+   public void remove(int val) {             //iteratively!!! 
       //search 
       if (root != null) {
          Node parent = null; 
@@ -177,15 +177,62 @@ public class BST {
             if (currNode.value = val)
                 found = true; 
             else if (currNode.value < val)
-
+               parent = delNode;
+               delNode = parent.value < val ? delNode.right : delNode.left;
             else 
 
          } 
+         if (found) { //delete
+            //check two children
+            if (delNode.left && delNode.right) {
+               Node pre = getInOrderPred(delNode);
+               
+               if (pred != null) {
+                  // swap value or nodes? 
+                  delNode.value = pred.value;
+                  delNode = pred; 
+               }
+            }       
+            //no children
+            if (!delNode.left && !delNode.right) { 
+               if (parent.left == null)
+                  parent.left = null; 
+               else 
+                  parent.right = null; 
+            }
+               
+            //one child 
+            else {
+               if(delNode.left == null) {
+                  if (parent.left == null) 
+                     parent.left = delNode.right;
+                  else
+                     paret.right = delNode.right; 
+               }
+               else {
+                  if (parent.left = null)
+                     parent.left = delNode.left;
+                  else
+                     parent.right = delNode.right;
+               }
+            }  
+         }
       }
       //have a reference to parent
       //two child case? one child? zero children? 
    }
 }
+
+FIND IN ORDER PREDECESSOR
+private Node getInOrderPred(Node tree)  {
+   Node  currentNode = tree; 
+   if (currentNode != null) 
+      while (currentNode.right ! = null) 
+         currentNode = currentNode.right; 
+      return currentNode; 
+   }
+   return null;
+} 
 
 
 
