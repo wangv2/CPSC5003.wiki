@@ -1,5 +1,7 @@
 **QUESTIONS**
 1. What is Big-O of the following functions?
+
+
 a)  int countOnes (int[] list) {
        int total = 0;
        for (int element : list) {
@@ -8,6 +10,8 @@ a)  int countOnes (int[] list) {
        }
        return total
    }
+
+
 b)  void functionOne (int n, int m) {
        for(int i = 0; i <= n; i++) {
           System.out.println(i);
@@ -16,7 +20,10 @@ b)  void functionOne (int n, int m) {
           System.out.println(j);
        }
     }
+
+
 What is the Big-O of binary search? Explain why? Is this the case for both the iterative and recursive solution?
+
 
 **MY ANSWERS**
 
