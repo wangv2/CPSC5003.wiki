@@ -1,4 +1,4 @@
-**QUESTIONS **
+**QUESTIONS**
 1. What is Big-O of the following functions?
 a)  int countOnes (int[] list) {
        int total = 0;
