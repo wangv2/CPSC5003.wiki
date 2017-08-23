@@ -236,14 +236,120 @@ private Node getInOrderPred(Node tree)  {
 
 --------------------------------------------------------------------------------------------------------------------------
 WEEK 2, Wednesday, 8/22/17
+ 
 
-HEAPS: 
-
+**MIDTERM OUTLINE**
 - write a recursive algorithm, recursive tracing, big o like the quiz 3, short and sweet figure out T(n), BST - do a modification on the search/insert/or known function(given some parameters), what would the tree look like after insert/remove and traversal, expression BST question (similar to practice midterm)
+
+
+HEAPS: (basic heap functionality) 
+- Think of a printer queue with FIFO priority, but think about emergency room or VIP pass
+- priority queue as an ADT
+   - operations: insert, delete min/ delete max, find min
+
+
+-Heap: 
+   1. data structure for priority queues (focus of today) 
+   2. memory space for dynamic allocation 
+- A heap is like a Binary tree that is: complete and has heaping ordering 
+- Complete: going top to bottom, and left to right
+- min and max heaps 
+- can be represented in an array
+- A complete binary tree of height h, has between 2^(h-1) and (2^h)-1 nodes. 
+- The height of a complete binary tree can be found by going all the way left (found in logn) 
+
+
+- children of ith node are at: 
+   - myArray[2*i+1]
+   - myArray[2*i+2]
+   - children are always one apart in a complete tree 
+
+
+- parent of ith node is at: 
+   - myArray[(i-1) / 2]
+   - use integer division!
+
+
+- minHeap algorithm
+   - put value at end of array
+   - compare with parents
+   - compare with its parents 
+   - if smaller, swap with parent
+   - repeat until value is larger than parent 
+
+
+- findMin
+   - if minHeap, return array[0] 
+   - O(1)
+
+
+- Delete 
+   - when you are deleting, you remove the min first in a minHeap, but the next item may not be the min 
+   - move last item in array to front (replace min) 
+   - percolate item down, and if larger, swap with SMALLEST child
+   - repeat until item is smaller than both its children 
+
+
+- complexity (worst case): 
+   - insert: logn
+   - findMin: logn
+   - deleteMin: logn
+
+
+Looking at the code... 
+
+public class binaryMinHeap {
+
+   private int[] data;  
+   private int heapSize; 
+
+//these methods should be indented once... 
+//with array implementation, think about what if the array is full! 
+public BinaryMinHeap(int size) {
+   // create new array
+   // set heapSize (we need to increment heapSize when insert and decrement with remove with array implementation) 
+}
+
+public int getMin() {
+   // data at index zero 
+}
+ 
+public void removeMin() {
+   // get last value in heap, copy value to index zero 
+   // decrease heap size
+   // (suggestion is to make a recursive helper function that allows you to get the move val to right place)
+}
+
+public boolean isEmpty() {
+   // if heapSize == zero (we need to increment heapSize when insert and decrement with remove) 
+}
+
+public String toString() {
+}
+
+public void insert(int x) {
+   // add to end of array
+   // increase heap size
+   // check with parent 
+   // (suggestion is to make a recursive helper function that allows you to get the inserted val in right place)
+}
+
+//Make these private functions below! 
+private getLeftChildIndex() {
+   //look at array implementation slide! 
+} 
+
+private getRightChildIndex() {
+   //look at array implementation slide! 
+} 
+
+private getParentIndex() {
+   //look at array implementation slide! 
+} 
+} 
 - 
 - 
-- 
-- 
+
 
 
 
