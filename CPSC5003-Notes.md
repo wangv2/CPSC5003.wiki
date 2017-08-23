@@ -235,7 +235,16 @@ private Node getInOrderPred(Node tree)  {
 } 
 
 --------------------------------------------------------------------------------------------------------------------------
-WEEK 2, Tuesday, 8/21/17
+WEEK 2, Wednesday, 8/22/17
+
+HEAPS: 
+
+- write a recursive algorithm, recursive tracing, big o like the quiz 3, short and sweet figure out T(n), BST - do a modification on the search/insert/or known function(given some parameters), what would the tree look like after insert/remove and traversal, expression BST question (similar to practice midterm)
+- 
+- 
+- 
+- 
+
 
 
 
