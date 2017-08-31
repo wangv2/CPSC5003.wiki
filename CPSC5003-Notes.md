@@ -349,8 +349,24 @@ private getParentIndex() {
 } 
 
 --------------------------------------------------------------------------------------------------------------------------
-WEEK 3, Monday, 8/28/17 
+WEEK 3, Wednesday, 8/30/17 
 
+HUFFMAN TREES
+
+1) know the frequency for each character
+2) construct a left node for every character that occurs at least once 
+3) 
+4) 
+
+- priority queue order by frequency 
+- min heap pp
+
+class Node {
+   Node left; 
+   Node right; 
+   char letter; 
+   int frequency; 
+} 
 
 
 
