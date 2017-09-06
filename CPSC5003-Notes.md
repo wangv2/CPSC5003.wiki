@@ -368,6 +368,15 @@ class Node {
    int frequency; 
 } 
 
+--------------------------------------------------------------------------------------------------------------------------
+WEEK 4, Monday, 9/5/17 
+
+- decipher the sorting codes (see which sort method and decipher what is happening in code) 
+- merge sort , recursive break it down until it is a bunch of 1 item arrays, then sort the little arrays
+- heap sort, 1) heapify O(n), 2) remove root until sorted 
+- heapify : find the last parents, swap with largest child 
+- recurrence relation is writing something in T(n) form 
+
 
 
 
